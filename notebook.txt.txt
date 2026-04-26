@@ -1,0 +1,62 @@
+💼 Author
+
+Jagdish Prasad
+
+
+
+---
+
+# 📄 2. `notebook.txt` (Project Summary Notes)
+
+```text
+PROJECT: Rapido Ride Cancellation Prediction
+
+OBJECTIVE:
+Predict whether a ride will be cancelled before it starts.
+
+STEPS:
+
+1. Data Loading
+- bookings, customers, drivers datasets
+
+2. Data Merging
+- Joined on customer_id and driver_id
+
+3. Data Cleaning
+- Removed duplicate columns (_x, _y)
+- Handled missing values
+
+4. Target Conversion
+- Cancelled → 1
+- Others → 0
+
+5. Feature Selection
+- Used operational features (surge, traffic, weather)
+- Removed leakage features (actual ride time, cancellation rate)
+
+6. Encoding
+- Label Encoding for categorical features
+
+7. Model Training
+- Random Forest Classifier
+- Handled class imbalance using class_weight
+
+8. Model Evaluation
+- Accuracy: ~74%
+- Recall improved using threshold tuning
+
+9. Threshold Calibration
+- Adjusted threshold from 0.5 → ~0.3
+- Improved cancellation detection
+
+10. Deployment
+- Built Streamlit dashboard
+- Real-time prediction
+- Risk categorization
+- Business recommendations
+
+KEY INSIGHT:
+Model probabilities were compressed due to imbalance, requiring threshold calibration for meaningful predictions.
+
+FINAL OUTCOME:
+End-to-end ML system with real-time decision support.
